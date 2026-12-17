@@ -1,0 +1,31 @@
+review_id,reviewer,comments_count,duration_min,outcome,language
+1,olena_k,6,35,Approved,Python
+2,maksym_d,3,15,Approved,JavaScript
+3,iryna_v,9,50,Changes Requested,Python
+4,taras_m,2,12,Approved,SQL
+5,olena_k,11,65,Rejected,TypeScript
+6,maksym_d,5,25,Approved,Python
+7,iryna_v,4,20,Approved,JavaScript
+8,taras_m,7,40,Changes Requested,Python
+9,olena_k,8,45,Approved,SQL
+10,maksym_d,2,10,Approved,Python
+11,iryna_v,12,70,Rejected,TypeScript
+12,taras_m,6,30,Approved,JavaScript
+13,olena_k,5,25,Approved,Python
+14,maksym_d,4,20,Approved,SQL
+15,iryna_v,10,55,Changes Requested,Python
+16,taras_m,3,15,Approved,JavaScript
+17,olena_k,7,35,Approved,TypeScript
+18,maksym_d,8,42,Changes Requested,Python
+19,iryna_v,6,30,Approved,SQL
+20,taras_m,4,18,Approved,Python
+21,olena_k,9,48,Changes Requested,JavaScript
+22,maksym_d,5,28,Approved,Python
+23,iryna_v,11,60,Rejected,TypeScript
+24,taras_m,3,14,Approved,SQL
+25,olena_k,6,32,Approved,Python
+26,maksym_d,7,38,Approved,JavaScript
+27,iryna_v,8,44,Changes Requested,Python
+28,taras_m,2,12,Approved,SQL
+29,olena_k,10,52,Changes Requested,TypeScript
+30,maksym_d,4,22,Approved,Python
